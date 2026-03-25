@@ -4,7 +4,7 @@ Collection of AI skills for design, development, and productivity.
 
 ## Skills
 
-### [impeccable](./impeccable)
+###（UI设计 评审） [impeccable](./impeccable)
 A comprehensive frontend design skill that helps AI generate distinctive, production-grade interfaces.
 
 **Features:**
